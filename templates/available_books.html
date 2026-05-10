@@ -1,0 +1,27 @@
+
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Available Books</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    <h1>Available Books</h1>
+    <nav>
+        <a href="/">Home</a> |
+        <a href="/rent/">Rent a Book</a> |
+        <a href="/books/">Available Books</a>
+    </nav>
+
+    <ul>
+        {% for book in books %}
+            <li>{{ book.title }} by {{ book.author }}</li>
+        {% empty %}
+            <li>No books available right now.</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>

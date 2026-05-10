@@ -1,0 +1,15 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Book Rented Successfully!</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    <h1>Book Rented Successfully!</h1>
+    <p>Thank you {{ rental.student_name }}! You rented "{{ rental.book.title }}" until {{ rental.return_date }}</p>
+    <a href="/rent/">Rent another book</a>
+</body>
+</html>
